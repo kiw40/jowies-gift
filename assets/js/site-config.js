@@ -13,8 +13,8 @@ window.JOWIE = {
   whatsappNumber: "256706324949",
 
   /* LOCATION — edit this one line when the full address is ready.
-     Example later: "Near Christina Guest House, [street], Uganda" */
-  location: "Near Christina Guest House",
+     Example later: "Opposite Christina Guest House, Kasana, Luweero, [street], Uganda" */
+  location: "Opposite Christina Guest House, Kasana, Luweero",
   locationRegion: "Uganda",
 
   /* LOGO — replace assets/logo.svg, or point this at a new file
@@ -24,5 +24,5 @@ window.JOWIE = {
   /* When the GitHub Pages address is known, paste it here, e.g.
      "https://username.github.io/jowies-gift/"
      Then also update the Open Graph tags in each HTML page. */
-  siteUrl: ""
+  siteUrl: "https://kiw40.github.io/jowies-gift/"
 };

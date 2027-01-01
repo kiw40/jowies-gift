@@ -10,7 +10,7 @@
 
   function applyConfig() {
     document.querySelectorAll("[data-location]").forEach(function (el) {
-      el.textContent = cfg.location || "Near Christina Guest House";
+      el.textContent = cfg.location || "Opposite Christina Guest House, Kasana, Luweero";
     });
     document.querySelectorAll("[data-phone-display]").forEach(function (el) {
       el.textContent = cfg.phoneDisplay || "0706 324 949";
