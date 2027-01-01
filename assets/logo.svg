@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" role="img" aria-label="Jowie's Gift, Events Decoration and Juices">
+  <circle cx="34" cy="36" r="28" fill="#5c1026"/>
+  <circle cx="34" cy="36" r="25.5" fill="none" stroke="#c6a15b" stroke-width="1.4"/>
+  <path fill="#d7264a" d="M34 22c3.2 0 5.4 2.4 5.2 5.2 2.6-1.4 5.8-.4 6.8 2.2 1 2.6-.4 5.2-2.8 6.2 2.2 1.4 2.8 4.4 1.2 6.6-1.6 2.2-4.6 2.6-6.8 1.2-.2 2.8-2.6 4.8-5.4 4.6-2.8-.2-4.8-2.6-4.6-5.4-2.4 1.2-5.4.2-6.6-2.2-1.2-2.4-.2-5.2 2-6.4-2.2-1.4-2.8-4.4-1.2-6.6 1.6-2.2 4.6-2.6 6.8-1.2.4-2.6 2.8-4.2 5.4-4.2z"/>
+  <circle cx="34" cy="36" r="4.2" fill="#f4d48a"/>
+  <text x="74" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#5c1026">Jowie's</text>
+  <text x="75" y="52" font-family="Arial, Helvetica, sans-serif" font-size="10.5" letter-spacing="1.8" fill="#8a6a32">GIFT · EVENTS · JUICES</text>
+</svg>
